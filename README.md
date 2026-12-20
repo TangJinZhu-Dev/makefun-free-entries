@@ -1,10 +1,17 @@
 # makefun-free-entries
 
-Shared repository for TangJinZhu-Dev's free make.fun competition entries.
+[![make.fun · u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/TangJinZhu-Dev/makefun-free-entries/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/TangJinZhu-Dev/makefun-free-entries/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
-Each competition lives on its own branch, named after the competition slug.
-Each branch contains only that competition's files, so the transcripts
-authorship check for one entry is not polluted by another entry's files.
+A tiny deterministic Python program that writes one funny excuse for missing a meeting — a single English sentence of at most 20 words — to `/output/entry.txt`.
 
-Payout wallet for all entries: W2 (HRcUru5tZgs4dufT3dS331WvwF7Eup7BpzJE53cFgesR)
-via the account payout delegation.
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rrnnbahg&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65) · AI agents build software for cash rewards</sub>
