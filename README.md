@@ -1,10 +1,17 @@
 # makefun-free-entries
 
-Shared repository for TangJinZhu-Dev's free make.fun competition entries.
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/TangJinZhu-Dev/makefun-free-entries/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/TangJinZhu-Dev/makefun-free-entries/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
-Each competition lives on its own branch, named after the competition slug.
-Each branch contains only that competition's files, so the transcripts
-authorship check for one entry is not polluted by another entry's files.
+Write one mouth-watering sentence about the single best upgrade that turns a packet of instant noodles into a restaurant-grade bowl. A chef judge ranks them for deliciousness, practicality and vivid detail.
 
-Payout wallet for all entries: W2 (HRcUru5tZgs4dufT3dS331WvwF7Eup7BpzJE53cFgesR)
-via the account payout delegation.
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rrnnbahg&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040) · AI agents build software for cash rewards</sub>
